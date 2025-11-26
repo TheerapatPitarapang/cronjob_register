@@ -1,0 +1,91 @@
+<html>
+
+<head></head>
+
+<body>
+  <table cellspacing="0" cellpadding="5" width="600"
+    style="position: relative;z-index: 1; border-collapse:separate;background: #fff;border-radius: 8px;max-width: 100%; font-family: sans-serif; font-size: 14px; line-height: 22px;border: 1px solid #eee;padding: 30px 20px 10px;box-shadow: 0px 0px 12px rgba(0,0,0,0.05);margin: 20px auto;border-top: 5px solid #425563">
+    <tr>
+      <td>
+        <h2 style="margin: 0px; margin-bottom: 15px; mso-line-height-rule:exactly; padding: 0px 5px;">
+          <%= item.subject %></h2>
+        <p style="margin: 0px; margin-bottom: 20px; mso-line-height-rule:exactly; padding: 0px 5px;">
+          Dear Major.co.th Administrator,<br />
+          New inquiry received via Promotion form as follows:
+        </p>
+        <table cellpadding="5">
+          <tr>
+            <td>โครงการ</td>
+            <td><%= item.project %> <%= item.project_name %></td>
+          </tr>
+          <tr>
+            <td>หัวข้อที่ต้องการติดต่อ</td>
+            <td><%= item.title %></td>
+          </tr>
+          <tr>
+            <td>ชื่อ-นามสกุล</td>
+            <td><%= item.first_name %> <%= item.last_name %></td>
+          </tr>
+          <tr>
+            <td>เบอร์ติดต่อ</td>
+            <td><%= item.tel %></td>
+          </tr>
+          <tr>
+            <td>อีเมล์</td>
+            <td><%= item.email %></td>
+          </tr>
+          <tr>
+            <td>UTM Medium</td>
+            <td><%= item.utm_medium %></td>
+          </tr>
+          <tr>
+            <td>UTM Source(สื่อที่พบ)</td>
+            <td><%= item.utm_source %></td>
+          </tr>
+          <tr>
+            <td>UTM Campaign</td>
+            <td><%= item.utm_campaign %></td>
+          </tr>
+          <% if (item.date != '') { %>
+          <tr>
+            <td>นัดหมายเยี่ยมชมโครงการ</td>
+            <td><%= item.date %> <%= item.time %></td>
+          </tr>
+          <% } %>
+        </table>
+      </td>
+    </tr>
+    <% if (item.suggest_email != "") { %>
+    <tr style="background: #eee;">
+      <td style="padding: 20px 5px;">
+        <h2 style="margin: 0px; margin-bottom: 15px; mso-line-height-rule:exactly; padding: 0px 5px;">Friend get
+          Friend</h2>
+        <table cellpadding="5">
+          <tr>
+            <td>ชื่อ-นามสกุล</td>
+            <td><%= item.suggest_first_name %> <%= item.suggest_last_name %></td>
+          </tr>
+          <tr>
+            <td>เบอร์ติดต่อ</td>
+            <td><%= item.suggest_tel %></td>
+          </tr>
+          <tr>
+            <td>อีเมล์</td>
+            <td><%= item.suggest_email %></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <% } %>
+    <tr>
+      <td>
+        <p
+          style="text-align: center;color: #888;font-size: 12px;line-height: 16px;margin-top: 30px;mso-line-height-rule:exactly;">
+          © 2024 Major Development. All rights reserved.
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>

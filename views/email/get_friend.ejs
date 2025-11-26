@@ -1,0 +1,33 @@
+<html>
+<head></head>
+<body>
+  <table cellspacing="0" cellpadding="5" width="600"
+    style="position: relative;z-index: 1; border-collapse:separate;background: #fff;border-radius: 8px;max-width: 100%; font-family: sans-serif; font-size: 14px; line-height: 22px;border: 1px solid #eee;padding: 30px 20px 10px;box-shadow: 0px 0px 12px rgba(0,0,0,0.05);margin: 20px auto;border-top: 5px solid #425563">
+    <tr>
+      <td align="center">
+        <h2 style="margin: 0px; margin-bottom: 15px; mso-line-height-rule:exactly;">
+          <%= item.subject %>
+        </h2>
+        <p style="margin: 0px; margin-bottom: 20px; mso-line-height-rule:exactly;">
+          Dear <%= item.suggest_first_name %> <%= item.suggest_last_name %>,<br/>
+          New inquiry received via get Friend form <%= item.first_name %> <%= item.last_name %><br/>
+          Suggest Project <u><b><%= item.project %> <%= item.project_name %></b></u>
+          <br/><br/><br/>
+          <a href="<%= item.project_url %>" style="text-decoration: none; color: #fff">
+            <button type="button" style="font-size: 14px;line-height: 20px;font-weight: 500;border-radius: 4px;color: #fff;border: 0px;padding: 12px 25px;background: #425563;mso-line-height-rule:exactly;">
+              Go to Project
+            </button>
+          </a>
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p style="text-align: center;color: #888;font-size: 12px;line-height: 16px;margin-top: 30px;mso-line-height-rule:exactly;">
+          © 2024 Major Development. All rights reserved.
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

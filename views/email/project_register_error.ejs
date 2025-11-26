@@ -1,0 +1,63 @@
+<html>
+<head></head>
+<body>
+  <table cellspacing="0" cellpadding="5" width="600"
+    style="position: relative;z-index: 1; border-collapse:separate;background: #fff;border-radius: 8px;max-width: 100%; font-family: sans-serif; font-size: 14px; line-height: 22px;border: 1px solid #eee;padding: 30px 20px 10px;box-shadow: 0px 0px 12px rgba(0,0,0,0.05);margin: 20px auto;border-top: 5px solid #d9534f">
+    <tr>
+      <td>
+        <h2 style="margin: 0px; margin-bottom: 15px; mso-line-height-rule:exactly; padding: 0px 5px; color: #d9534f;">
+          ERROR: Cronjob Failed</h2>
+        <p style="margin: 0px; margin-bottom: 20px; mso-line-height-rule:exactly; padding: 0px 5px;">
+          Dear Administrator,<br />
+          An error has occurred while processing the following cronjobs. Please see the details below:
+        </p>
+
+        <p style="font-size: 14px; color: #333;">
+          <strong>Total Failed Cronjobs: <%= item.length %></strong>
+        </p>
+
+        <% item.forEach(function(item) { %>
+        <table cellpadding="5" style="margin-bottom: 20px;">
+          <tr>
+            <td><strong>Cronjob ID</strong></td>
+            <td><%= item.cronjob_id %></td>
+          </tr>
+          <tr>
+            <td><strong>Sent Type</strong></td>
+            <td><%= item.sent_type %></td>
+          </tr>
+          <tr>
+            <td><strong>Title</strong></td>
+            <td><%= item.title_type %></td>
+          </tr>
+          <tr>
+            <td><strong>Attempts</strong></td>
+            <td><%= item.num_sent %> times</td>
+          </tr>
+          <tr>
+            <td><strong>Register ID</strong></td>
+            <td><%= item.register_id %></td>
+          </tr>
+          <tr>
+            <td><strong>Error Log Message</strong></td>
+            <td><%= item.log %></td>
+          </tr>
+          <tr>
+            <td><strong>Date of Failure</strong></td>
+            <td><%= item.updated_at %></td>
+          </tr>
+        </table>
+        <hr>
+        <% }); %>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p style="text-align: center;color: #888;font-size: 12px;line-height: 16px;margin-top: 30px;mso-line-height-rule:exactly;">
+          © 2024 Major Development. All rights reserved.
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

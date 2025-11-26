@@ -1,0 +1,4 @@
+@echo off
+cd /d "E:\JOB APPLICATION\WEBMAJOR_CONJOB\cronjob\cronjob"
+npm run build && pm2 start ecosystem.config.js
+exit
